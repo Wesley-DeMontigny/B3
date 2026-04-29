@@ -1,0 +1,15 @@
+model	display_name	median_skill
+chatgpt_autonomous	ChatGPT Autonomous	0.8382930387265166
+chatgpt_coordinator	ChatGPT Coordinator	6.142558192723026
+claude_autonomous	Claude Autonomous	0.22830263896441083
+claude_coordinator	Claude Coordinator	3.6977908862447437
+gemini_flash_autonomous	Gemini Flash Autonomous	0.08907923431408449
+gemini_flash_coordinator	Gemini Flash Coordinator	4.656124919082032
+gemma_autonomous	Gemma Autonomous	0.035640455360560645
+gemma_coordinator	Gemma Coordinator	1.082750493395509
+information_gain_bayesian	Information Gain	4.8538459795321245
+llama_autonomous	Llama Autonomous	0.04772669220241734
+llama_coordinator	Llama Coordinator	4.359074015914474
+map_bayesian	MAP	6.3949591704795825
+posterior_draw_bayesian	Posterior Draw	1.4424037501193219
+thompson_sampling_bayesian	Thompson Sampling	1.4395092810390193

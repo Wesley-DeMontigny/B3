@@ -1,0 +1,8762 @@
+{
+  "board_size": 10,
+  "boat_sizes": [
+    5,
+    4,
+    3,
+    3,
+    2
+  ],
+  "boards": [
+    {
+      "board_id": "board_051",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_052",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_053",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_054",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_055",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_056",
+      "placements": [
+        {
+          "anchor_x": 9,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_057",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_058",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_059",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_060",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_061",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_062",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_063",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_064",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_065",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_066",
+      "placements": [
+        {
+          "anchor_x": 9,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_067",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_068",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_069",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_070",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_071",
+      "placements": [
+        {
+          "anchor_x": 9,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_072",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_073",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_074",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_075",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_076",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_077",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_078",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_079",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_080",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_081",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_082",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_083",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_084",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_085",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_086",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_087",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_088",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_089",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_090",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_091",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_092",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_093",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_094",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_095",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_096",
+      "placements": [
+        {
+          "anchor_x": 9,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_097",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_098",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_099",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_100",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_101",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_102",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_103",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_104",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_105",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_106",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_107",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_108",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_109",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_110",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_111",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_112",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_113",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_114",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_115",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_116",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_117",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_118",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_119",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_120",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_121",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_122",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_123",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_124",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_125",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_126",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_127",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_128",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_129",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_130",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_131",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_132",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_133",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_134",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_135",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_136",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_137",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_138",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_139",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_140",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_141",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_142",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_143",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_144",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_145",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_146",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_147",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_148",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_149",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_150",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_151",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_152",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_153",
+      "placements": [
+        {
+          "anchor_x": 9,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_154",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_155",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_156",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_157",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_158",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_159",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_160",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_161",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_162",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_163",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_164",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_165",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_166",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_167",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_168",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_169",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_170",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_171",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_172",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_173",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_174",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_175",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_176",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_177",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_178",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_179",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_180",
+      "placements": [
+        {
+          "anchor_x": 9,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_181",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_182",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_183",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_184",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_185",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_186",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_187",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_188",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_189",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_190",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_191",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_192",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_193",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_194",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_195",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_196",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_197",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_198",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_199",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_200",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_201",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_202",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_203",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_204",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_205",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_206",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_207",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_208",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_209",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_210",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_211",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_212",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_213",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_214",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_215",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_216",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_217",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_218",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_219",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_220",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_221",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_222",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_223",
+      "placements": [
+        {
+          "anchor_x": 9,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_224",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_225",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_226",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_227",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_228",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_229",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_230",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_231",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_232",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_233",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_234",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_235",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_236",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_237",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_238",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_239",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_240",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_241",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_242",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_243",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_244",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_245",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_246",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_247",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_248",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_249",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_250",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_251",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_252",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_253",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_254",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_255",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_256",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_257",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_258",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_259",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_260",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_261",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_262",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_263",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 8,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_264",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_265",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_266",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_267",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_268",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_269",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_270",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_271",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_272",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_273",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_274",
+      "placements": [
+        {
+          "anchor_x": 9,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_275",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_276",
+      "placements": [
+        {
+          "anchor_x": 8,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_277",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_278",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_279",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_280",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_281",
+      "placements": [
+        {
+          "anchor_x": 9,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 4,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_282",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_283",
+      "placements": [
+        {
+          "anchor_x": 0,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_284",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_285",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_286",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_287",
+      "placements": [
+        {
+          "anchor_x": 2,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 2,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_288",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_289",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 5
+        }
+      ]
+    },
+    {
+      "board_id": "board_290",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_291",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_292",
+      "placements": [
+        {
+          "anchor_x": 9,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 6,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_293",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 7,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_294",
+      "placements": [
+        {
+          "anchor_x": 7,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 8,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 1,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_295",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 9,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_296",
+      "placements": [
+        {
+          "anchor_x": 6,
+          "anchor_y": 5,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 8,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 0,
+          "is_vertical": true,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 2
+        }
+      ]
+    },
+    {
+      "board_id": "board_297",
+      "placements": [
+        {
+          "anchor_x": 4,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 6,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": false,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_298",
+      "placements": [
+        {
+          "anchor_x": 3,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 4,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 0,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "board_id": "board_299",
+      "placements": [
+        {
+          "anchor_x": 5,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 2
+        },
+        {
+          "anchor_x": 7,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 5
+        },
+        {
+          "anchor_x": 1,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        },
+        {
+          "anchor_x": 0,
+          "anchor_y": 3,
+          "is_vertical": true,
+          "size": 3
+        }
+      ]
+    },
+    {
+      "board_id": "board_300",
+      "placements": [
+        {
+          "anchor_x": 1,
+          "anchor_y": 6,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 7,
+          "is_vertical": false,
+          "size": 2
+        },
+        {
+          "anchor_x": 4,
+          "anchor_y": 1,
+          "is_vertical": false,
+          "size": 5
+        },
+        {
+          "anchor_x": 2,
+          "anchor_y": 2,
+          "is_vertical": true,
+          "size": 3
+        },
+        {
+          "anchor_x": 3,
+          "anchor_y": 9,
+          "is_vertical": false,
+          "size": 4
+        }
+      ]
+    }
+  ]
+}
